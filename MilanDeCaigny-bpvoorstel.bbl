@@ -1,0 +1,899 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{Andreolini2014}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=be22c7636c19c0dc2e984e923a0cd516}{%
+           family={Andreolini},
+           familyi={A\bibinitperiod},
+           given={Mauro},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1b9fd8215999a5d1381998aa16f08826}{%
+           family={Dalla\bibnamedelima Valle},
+           familyi={D\bibinitperiod\bibinitdelim V\bibinitperiod},
+           given={Alessio},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ae63522d9ac4416c64187bad7a748736}{%
+           family={Dazzi},
+           familyi={D\bibinitperiod},
+           given={Patrizio},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=32583e42ef24d16c363851d869569715}{%
+           family={Colajanni},
+           familyi={C\bibinitperiod},
+           given={Michele},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1a023d30eebf5a9cfc86d50ffe6231dd}
+      \strng{fullhash}{a24e367585aaa2da53fcd0835655291b}
+      \strng{fullhashraw}{a24e367585aaa2da53fcd0835655291b}
+      \strng{bibnamehash}{a24e367585aaa2da53fcd0835655291b}
+      \strng{authorbibnamehash}{a24e367585aaa2da53fcd0835655291b}
+      \strng{authornamehash}{1a023d30eebf5a9cfc86d50ffe6231dd}
+      \strng{authorfullhash}{a24e367585aaa2da53fcd0835655291b}
+      \strng{authorfullhashraw}{a24e367585aaa2da53fcd0835655291b}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the 10th International Conference on Performance Evaluation}
+      \field{title}{High Scalability Monitoring for Complex IT Environments}
+      \field{urlday}{8}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2014}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.scitepress.org/PublishedPapers/2014/47940/
+      \endverb
+      \verb{url}
+      \verb https://www.scitepress.org/PublishedPapers/2014/47940/
+      \endverb
+    \endentry
+    \entry{Brooks2004}{online}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=322d87c089678ecbc3f9e119bc3ec3fa}{%
+           family={Brooks},
+           familyi={B\bibinitperiod},
+           given={J.\bibnamedelimi R.},
+           giveni={J\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ff80eca47f588704a2a0f92157a28cb4}
+      \strng{fullhash}{ff80eca47f588704a2a0f92157a28cb4}
+      \strng{fullhashraw}{ff80eca47f588704a2a0f92157a28cb4}
+      \strng{bibnamehash}{ff80eca47f588704a2a0f92157a28cb4}
+      \strng{authorbibnamehash}{ff80eca47f588704a2a0f92157a28cb4}
+      \strng{authornamehash}{ff80eca47f588704a2a0f92157a28cb4}
+      \strng{authorfullhash}{ff80eca47f588704a2a0f92157a28cb4}
+      \strng{authorfullhashraw}{ff80eca47f588704a2a0f92157a28cb4}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Root Cause Analysis and IT System Monitoring}
+      \field{urlday}{7}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2004}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://dspace.mit.edu/handle/1721.1/34744
+      \endverb
+      \verb{url}
+      \verb https://dspace.mit.edu/handle/1721.1/34744
+      \endverb
+    \endentry
+    \entry{Chaplin2025}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=567faf4c0f078bf13f2c9e1105376c56}{%
+           family={Chaplin},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{567faf4c0f078bf13f2c9e1105376c56}
+      \strng{fullhash}{567faf4c0f078bf13f2c9e1105376c56}
+      \strng{fullhashraw}{567faf4c0f078bf13f2c9e1105376c56}
+      \strng{bibnamehash}{567faf4c0f078bf13f2c9e1105376c56}
+      \strng{authorbibnamehash}{567faf4c0f078bf13f2c9e1105376c56}
+      \strng{authornamehash}{567faf4c0f078bf13f2c9e1105376c56}
+      \strng{authorfullhash}{567faf4c0f078bf13f2c9e1105376c56}
+      \strng{authorfullhashraw}{567faf4c0f078bf13f2c9e1105376c56}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Incident Response Metrics: MTTD, MTTR and More}
+      \field{urlday}{8}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://rootly.com/incident-response/metrics
+      \endverb
+      \verb{url}
+      \verb https://rootly.com/incident-response/metrics
+      \endverb
+    \endentry
+    \entry{Matthias2025}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=5a747a35744e5f50f55d0bac09a43d8d}{%
+           family={Matthias},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{5a747a35744e5f50f55d0bac09a43d8d}
+      \strng{fullhash}{5a747a35744e5f50f55d0bac09a43d8d}
+      \strng{fullhashraw}{5a747a35744e5f50f55d0bac09a43d8d}
+      \strng{bibnamehash}{5a747a35744e5f50f55d0bac09a43d8d}
+      \strng{authorbibnamehash}{5a747a35744e5f50f55d0bac09a43d8d}
+      \strng{authornamehash}{5a747a35744e5f50f55d0bac09a43d8d}
+      \strng{authorfullhash}{5a747a35744e5f50f55d0bac09a43d8d}
+      \strng{authorfullhashraw}{5a747a35744e5f50f55d0bac09a43d8d}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{WMS-systeem in de logistiek: Wat is het en hoe werkt het?}
+      \field{urlday}{5}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://logisticelephant.nl/artikel/wms-systeem-logistiek/
+      \endverb
+      \verb{url}
+      \verb https://logisticelephant.nl/artikel/wms-systeem-logistiek/
+      \endverb
+    \endentry
+    \entry{Mireles2024}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=10db793c212ff124847e346d122138b8}{%
+           family={Mireles},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{10db793c212ff124847e346d122138b8}
+      \strng{fullhash}{10db793c212ff124847e346d122138b8}
+      \strng{fullhashraw}{10db793c212ff124847e346d122138b8}
+      \strng{bibnamehash}{10db793c212ff124847e346d122138b8}
+      \strng{authorbibnamehash}{10db793c212ff124847e346d122138b8}
+      \strng{authornamehash}{10db793c212ff124847e346d122138b8}
+      \strng{authorfullhash}{10db793c212ff124847e346d122138b8}
+      \strng{authorfullhashraw}{10db793c212ff124847e346d122138b8}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The strategic advantage of end-to-end monitoring for businesses}
+      \field{urlday}{6}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2024}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://newrelic.com/blog/how-to-relic/the-strategic-advantage-of-end-to-end-monitoring-for-businesses
+      \endverb
+      \verb{url}
+      \verb https://newrelic.com/blog/how-to-relic/the-strategic-advantage-of-end-to-end-monitoring-for-businesses
+      \endverb
+    \endentry
+    \entry{Raza2025}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=80178def117b24c87722f96bc29ba04b}{%
+           family={Raza},
+           familyi={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{80178def117b24c87722f96bc29ba04b}
+      \strng{fullhash}{80178def117b24c87722f96bc29ba04b}
+      \strng{fullhashraw}{80178def117b24c87722f96bc29ba04b}
+      \strng{bibnamehash}{80178def117b24c87722f96bc29ba04b}
+      \strng{authorbibnamehash}{80178def117b24c87722f96bc29ba04b}
+      \strng{authornamehash}{80178def117b24c87722f96bc29ba04b}
+      \strng{authorfullhash}{80178def117b24c87722f96bc29ba04b}
+      \strng{authorfullhashraw}{80178def117b24c87722f96bc29ba04b}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Service Performance Monitoring Explained}
+      \field{urlday}{8}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.splunk.com/en_us/blog/learn/service-performance-monitoring.html
+      \endverb
+      \verb{url}
+      \verb https://www.splunk.com/en_us/blog/learn/service-performance-monitoring.html
+      \endverb
+    \endentry
+    \entry{Rodrigue2024}{online}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=e14b83838eb71945757f91a4de96a3b1}{%
+           family={Rodrigue},
+           familyi={R\bibinitperiod},
+           given={Jean-Paul},
+           giveni={J\bibinithyphendelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=614fbd413e85fbf127bb3d3aa2a73ff8}{%
+           family={Notteboom},
+           familyi={N\bibinitperiod},
+           given={Theo},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a02b1a69456e279734fbfb9ff256170c}{%
+           family={Pallis},
+           familyi={P\bibinitperiod},
+           given={Athanasios},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{9d50390fb60f7c75e1e098a83d9e14e7}
+      \strng{fullhash}{c8d2327a23cb6499c9ab69ed88ad11ab}
+      \strng{fullhashraw}{c8d2327a23cb6499c9ab69ed88ad11ab}
+      \strng{bibnamehash}{c8d2327a23cb6499c9ab69ed88ad11ab}
+      \strng{authorbibnamehash}{c8d2327a23cb6499c9ab69ed88ad11ab}
+      \strng{authornamehash}{9d50390fb60f7c75e1e098a83d9e14e7}
+      \strng{authorfullhash}{c8d2327a23cb6499c9ab69ed88ad11ab}
+      \strng{authorfullhashraw}{c8d2327a23cb6499c9ab69ed88ad11ab}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Digital Transformation in Port Logistics}
+      \field{urlday}{6}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2024}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://porteconomicsmanagement.org/pemp/contents/part3/digital-transformation/
+      \endverb
+      \verb{url}
+      \verb https://porteconomicsmanagement.org/pemp/contents/part3/digital-transformation/
+      \endverb
+    \endentry
+    \entry{Saminathan2021}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=25ca0f5f9f6374115855ce91fb0d5126}{%
+           family={Saminathan},
+           familyi={S\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{cedd68b09275efb1adf049468bb2f754}
+      \strng{fullhash}{cedd68b09275efb1adf049468bb2f754}
+      \strng{fullhashraw}{cedd68b09275efb1adf049468bb2f754}
+      \strng{bibnamehash}{cedd68b09275efb1adf049468bb2f754}
+      \strng{authorbibnamehash}{cedd68b09275efb1adf049468bb2f754}
+      \strng{authornamehash}{cedd68b09275efb1adf049468bb2f754}
+      \strng{authorfullhash}{cedd68b09275efb1adf049468bb2f754}
+      \strng{authorfullhashraw}{cedd68b09275efb1adf049468bb2f754}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{End-to-End Observability in Cloud-Native Systems: Integrating Distributed Tracing and Real-Time Analytics}
+      \field{urlday}{8}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2021}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.researchgate.net/publication/398300799_End-to-End_Observability_in_Cloud-Native_Systems_Integrating_Distributed_Tracing_and_Real-Time_Analytics
+      \endverb
+      \verb{url}
+      \verb https://www.researchgate.net/publication/398300799_End-to-End_Observability_in_Cloud-Native_Systems_Integrating_Distributed_Tracing_and_Real-Time_Analytics
+      \endverb
+    \endentry
+    \entry{SAPn.d.}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=999bc6b18351bbe817d26f559ba408ae}{%
+           family={SAP},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{999bc6b18351bbe817d26f559ba408ae}
+      \strng{fullhash}{999bc6b18351bbe817d26f559ba408ae}
+      \strng{fullhashraw}{999bc6b18351bbe817d26f559ba408ae}
+      \strng{bibnamehash}{999bc6b18351bbe817d26f559ba408ae}
+      \strng{authorbibnamehash}{999bc6b18351bbe817d26f559ba408ae}
+      \strng{authornamehash}{999bc6b18351bbe817d26f559ba408ae}
+      \strng{authorfullhash}{999bc6b18351bbe817d26f559ba408ae}
+      \strng{authorfullhashraw}{999bc6b18351bbe817d26f559ba408ae}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{What is a TMS?}
+      \field{urlday}{5}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{n.d.}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.sap.com/belgie/products/scm/transportation-logistics/what-is-a-tms.html
+      \endverb
+      \verb{url}
+      \verb https://www.sap.com/belgie/products/scm/transportation-logistics/what-is-a-tms.html
+      \endverb
+    \endentry
+    \entry{Shaikh2025}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=d3ad096f9f0516855992cb8aef3fd23b}{%
+           family={Shaikh},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{d3ad096f9f0516855992cb8aef3fd23b}
+      \strng{fullhash}{d3ad096f9f0516855992cb8aef3fd23b}
+      \strng{fullhashraw}{d3ad096f9f0516855992cb8aef3fd23b}
+      \strng{bibnamehash}{d3ad096f9f0516855992cb8aef3fd23b}
+      \strng{authorbibnamehash}{d3ad096f9f0516855992cb8aef3fd23b}
+      \strng{authornamehash}{d3ad096f9f0516855992cb8aef3fd23b}
+      \strng{authorfullhash}{d3ad096f9f0516855992cb8aef3fd23b}
+      \strng{authorfullhashraw}{d3ad096f9f0516855992cb8aef3fd23b}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{End-to-End Monitoring}
+      \field{urlday}{5}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://last9.io/blog/end-to-end-monitoring/
+      \endverb
+      \verb{url}
+      \verb https://last9.io/blog/end-to-end-monitoring/
+      \endverb
+    \endentry
+    \entry{Thalheim2017}{online}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=7896a3ef96148791076ed9b532b1f42b}{%
+           family={Thalheim},
+           familyi={T\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{026a5b2f5b82865c641c1b494c8948ed}
+      \strng{fullhash}{026a5b2f5b82865c641c1b494c8948ed}
+      \strng{fullhashraw}{026a5b2f5b82865c641c1b494c8948ed}
+      \strng{bibnamehash}{026a5b2f5b82865c641c1b494c8948ed}
+      \strng{authorbibnamehash}{026a5b2f5b82865c641c1b494c8948ed}
+      \strng{authornamehash}{026a5b2f5b82865c641c1b494c8948ed}
+      \strng{authorfullhash}{026a5b2f5b82865c641c1b494c8948ed}
+      \strng{authorfullhashraw}{026a5b2f5b82865c641c1b494c8948ed}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Tracing and Root Cause Detection in Distributed Systems}
+      \field{urlday}{7}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2017}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/1709.06686
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/1709.06686
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global/global}
+    \entry{Andreolini2014}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=be22c7636c19c0dc2e984e923a0cd516}{%
+           family={Andreolini},
+           familyi={A\bibinitperiod},
+           given={Mauro},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1b9fd8215999a5d1381998aa16f08826}{%
+           family={Dalla\bibnamedelima Valle},
+           familyi={D\bibinitperiod\bibinitdelim V\bibinitperiod},
+           given={Alessio},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ae63522d9ac4416c64187bad7a748736}{%
+           family={Dazzi},
+           familyi={D\bibinitperiod},
+           given={Patrizio},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=32583e42ef24d16c363851d869569715}{%
+           family={Colajanni},
+           familyi={C\bibinitperiod},
+           given={Michele},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1a023d30eebf5a9cfc86d50ffe6231dd}
+      \strng{fullhash}{a24e367585aaa2da53fcd0835655291b}
+      \strng{fullhashraw}{a24e367585aaa2da53fcd0835655291b}
+      \strng{bibnamehash}{a24e367585aaa2da53fcd0835655291b}
+      \strng{authorbibnamehash}{a24e367585aaa2da53fcd0835655291b}
+      \strng{authornamehash}{1a023d30eebf5a9cfc86d50ffe6231dd}
+      \strng{authorfullhash}{a24e367585aaa2da53fcd0835655291b}
+      \strng{authorfullhashraw}{a24e367585aaa2da53fcd0835655291b}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the 10th International Conference on Performance Evaluation}
+      \field{title}{High Scalability Monitoring for Complex IT Environments}
+      \field{urlday}{8}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2014}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.scitepress.org/PublishedPapers/2014/47940/
+      \endverb
+      \verb{url}
+      \verb https://www.scitepress.org/PublishedPapers/2014/47940/
+      \endverb
+    \endentry
+    \entry{Brooks2004}{online}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=322d87c089678ecbc3f9e119bc3ec3fa}{%
+           family={Brooks},
+           familyi={B\bibinitperiod},
+           given={J.\bibnamedelimi R.},
+           giveni={J\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ff80eca47f588704a2a0f92157a28cb4}
+      \strng{fullhash}{ff80eca47f588704a2a0f92157a28cb4}
+      \strng{fullhashraw}{ff80eca47f588704a2a0f92157a28cb4}
+      \strng{bibnamehash}{ff80eca47f588704a2a0f92157a28cb4}
+      \strng{authorbibnamehash}{ff80eca47f588704a2a0f92157a28cb4}
+      \strng{authornamehash}{ff80eca47f588704a2a0f92157a28cb4}
+      \strng{authorfullhash}{ff80eca47f588704a2a0f92157a28cb4}
+      \strng{authorfullhashraw}{ff80eca47f588704a2a0f92157a28cb4}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Root Cause Analysis and IT System Monitoring}
+      \field{urlday}{7}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2004}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://dspace.mit.edu/handle/1721.1/34744
+      \endverb
+      \verb{url}
+      \verb https://dspace.mit.edu/handle/1721.1/34744
+      \endverb
+    \endentry
+    \entry{Chaplin2025}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=567faf4c0f078bf13f2c9e1105376c56}{%
+           family={Chaplin},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{567faf4c0f078bf13f2c9e1105376c56}
+      \strng{fullhash}{567faf4c0f078bf13f2c9e1105376c56}
+      \strng{fullhashraw}{567faf4c0f078bf13f2c9e1105376c56}
+      \strng{bibnamehash}{567faf4c0f078bf13f2c9e1105376c56}
+      \strng{authorbibnamehash}{567faf4c0f078bf13f2c9e1105376c56}
+      \strng{authornamehash}{567faf4c0f078bf13f2c9e1105376c56}
+      \strng{authorfullhash}{567faf4c0f078bf13f2c9e1105376c56}
+      \strng{authorfullhashraw}{567faf4c0f078bf13f2c9e1105376c56}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Incident Response Metrics: MTTD, MTTR and More}
+      \field{urlday}{8}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://rootly.com/incident-response/metrics
+      \endverb
+      \verb{url}
+      \verb https://rootly.com/incident-response/metrics
+      \endverb
+    \endentry
+    \entry{Matthias2025}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=5a747a35744e5f50f55d0bac09a43d8d}{%
+           family={Matthias},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{5a747a35744e5f50f55d0bac09a43d8d}
+      \strng{fullhash}{5a747a35744e5f50f55d0bac09a43d8d}
+      \strng{fullhashraw}{5a747a35744e5f50f55d0bac09a43d8d}
+      \strng{bibnamehash}{5a747a35744e5f50f55d0bac09a43d8d}
+      \strng{authorbibnamehash}{5a747a35744e5f50f55d0bac09a43d8d}
+      \strng{authornamehash}{5a747a35744e5f50f55d0bac09a43d8d}
+      \strng{authorfullhash}{5a747a35744e5f50f55d0bac09a43d8d}
+      \strng{authorfullhashraw}{5a747a35744e5f50f55d0bac09a43d8d}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{WMS-systeem in de logistiek: Wat is het en hoe werkt het?}
+      \field{urlday}{5}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://logisticelephant.nl/artikel/wms-systeem-logistiek/
+      \endverb
+      \verb{url}
+      \verb https://logisticelephant.nl/artikel/wms-systeem-logistiek/
+      \endverb
+    \endentry
+    \entry{Mireles2024}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=10db793c212ff124847e346d122138b8}{%
+           family={Mireles},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{10db793c212ff124847e346d122138b8}
+      \strng{fullhash}{10db793c212ff124847e346d122138b8}
+      \strng{fullhashraw}{10db793c212ff124847e346d122138b8}
+      \strng{bibnamehash}{10db793c212ff124847e346d122138b8}
+      \strng{authorbibnamehash}{10db793c212ff124847e346d122138b8}
+      \strng{authornamehash}{10db793c212ff124847e346d122138b8}
+      \strng{authorfullhash}{10db793c212ff124847e346d122138b8}
+      \strng{authorfullhashraw}{10db793c212ff124847e346d122138b8}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The strategic advantage of end-to-end monitoring for businesses}
+      \field{urlday}{6}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2024}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://newrelic.com/blog/how-to-relic/the-strategic-advantage-of-end-to-end-monitoring-for-businesses
+      \endverb
+      \verb{url}
+      \verb https://newrelic.com/blog/how-to-relic/the-strategic-advantage-of-end-to-end-monitoring-for-businesses
+      \endverb
+    \endentry
+    \entry{Raza2025}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=80178def117b24c87722f96bc29ba04b}{%
+           family={Raza},
+           familyi={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{80178def117b24c87722f96bc29ba04b}
+      \strng{fullhash}{80178def117b24c87722f96bc29ba04b}
+      \strng{fullhashraw}{80178def117b24c87722f96bc29ba04b}
+      \strng{bibnamehash}{80178def117b24c87722f96bc29ba04b}
+      \strng{authorbibnamehash}{80178def117b24c87722f96bc29ba04b}
+      \strng{authornamehash}{80178def117b24c87722f96bc29ba04b}
+      \strng{authorfullhash}{80178def117b24c87722f96bc29ba04b}
+      \strng{authorfullhashraw}{80178def117b24c87722f96bc29ba04b}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Service Performance Monitoring Explained}
+      \field{urlday}{8}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.splunk.com/en_us/blog/learn/service-performance-monitoring.html
+      \endverb
+      \verb{url}
+      \verb https://www.splunk.com/en_us/blog/learn/service-performance-monitoring.html
+      \endverb
+    \endentry
+    \entry{Rodrigue2024}{online}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=e14b83838eb71945757f91a4de96a3b1}{%
+           family={Rodrigue},
+           familyi={R\bibinitperiod},
+           given={Jean-Paul},
+           giveni={J\bibinithyphendelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=614fbd413e85fbf127bb3d3aa2a73ff8}{%
+           family={Notteboom},
+           familyi={N\bibinitperiod},
+           given={Theo},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a02b1a69456e279734fbfb9ff256170c}{%
+           family={Pallis},
+           familyi={P\bibinitperiod},
+           given={Athanasios},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{9d50390fb60f7c75e1e098a83d9e14e7}
+      \strng{fullhash}{c8d2327a23cb6499c9ab69ed88ad11ab}
+      \strng{fullhashraw}{c8d2327a23cb6499c9ab69ed88ad11ab}
+      \strng{bibnamehash}{c8d2327a23cb6499c9ab69ed88ad11ab}
+      \strng{authorbibnamehash}{c8d2327a23cb6499c9ab69ed88ad11ab}
+      \strng{authornamehash}{9d50390fb60f7c75e1e098a83d9e14e7}
+      \strng{authorfullhash}{c8d2327a23cb6499c9ab69ed88ad11ab}
+      \strng{authorfullhashraw}{c8d2327a23cb6499c9ab69ed88ad11ab}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Digital Transformation in Port Logistics}
+      \field{urlday}{6}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2024}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://porteconomicsmanagement.org/pemp/contents/part3/digital-transformation/
+      \endverb
+      \verb{url}
+      \verb https://porteconomicsmanagement.org/pemp/contents/part3/digital-transformation/
+      \endverb
+    \endentry
+    \entry{Saminathan2021}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=25ca0f5f9f6374115855ce91fb0d5126}{%
+           family={Saminathan},
+           familyi={S\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{cedd68b09275efb1adf049468bb2f754}
+      \strng{fullhash}{cedd68b09275efb1adf049468bb2f754}
+      \strng{fullhashraw}{cedd68b09275efb1adf049468bb2f754}
+      \strng{bibnamehash}{cedd68b09275efb1adf049468bb2f754}
+      \strng{authorbibnamehash}{cedd68b09275efb1adf049468bb2f754}
+      \strng{authornamehash}{cedd68b09275efb1adf049468bb2f754}
+      \strng{authorfullhash}{cedd68b09275efb1adf049468bb2f754}
+      \strng{authorfullhashraw}{cedd68b09275efb1adf049468bb2f754}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{End-to-End Observability in Cloud-Native Systems: Integrating Distributed Tracing and Real-Time Analytics}
+      \field{urlday}{8}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2021}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.researchgate.net/publication/398300799_End-to-End_Observability_in_Cloud-Native_Systems_Integrating_Distributed_Tracing_and_Real-Time_Analytics
+      \endverb
+      \verb{url}
+      \verb https://www.researchgate.net/publication/398300799_End-to-End_Observability_in_Cloud-Native_Systems_Integrating_Distributed_Tracing_and_Real-Time_Analytics
+      \endverb
+    \endentry
+    \entry{SAPn.d.}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=999bc6b18351bbe817d26f559ba408ae}{%
+           family={SAP},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{999bc6b18351bbe817d26f559ba408ae}
+      \strng{fullhash}{999bc6b18351bbe817d26f559ba408ae}
+      \strng{fullhashraw}{999bc6b18351bbe817d26f559ba408ae}
+      \strng{bibnamehash}{999bc6b18351bbe817d26f559ba408ae}
+      \strng{authorbibnamehash}{999bc6b18351bbe817d26f559ba408ae}
+      \strng{authornamehash}{999bc6b18351bbe817d26f559ba408ae}
+      \strng{authorfullhash}{999bc6b18351bbe817d26f559ba408ae}
+      \strng{authorfullhashraw}{999bc6b18351bbe817d26f559ba408ae}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{What is a TMS?}
+      \field{urlday}{5}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{n.d.}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.sap.com/belgie/products/scm/transportation-logistics/what-is-a-tms.html
+      \endverb
+      \verb{url}
+      \verb https://www.sap.com/belgie/products/scm/transportation-logistics/what-is-a-tms.html
+      \endverb
+    \endentry
+    \entry{Shaikh2025}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=d3ad096f9f0516855992cb8aef3fd23b}{%
+           family={Shaikh},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{d3ad096f9f0516855992cb8aef3fd23b}
+      \strng{fullhash}{d3ad096f9f0516855992cb8aef3fd23b}
+      \strng{fullhashraw}{d3ad096f9f0516855992cb8aef3fd23b}
+      \strng{bibnamehash}{d3ad096f9f0516855992cb8aef3fd23b}
+      \strng{authorbibnamehash}{d3ad096f9f0516855992cb8aef3fd23b}
+      \strng{authornamehash}{d3ad096f9f0516855992cb8aef3fd23b}
+      \strng{authorfullhash}{d3ad096f9f0516855992cb8aef3fd23b}
+      \strng{authorfullhashraw}{d3ad096f9f0516855992cb8aef3fd23b}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{End-to-End Monitoring}
+      \field{urlday}{5}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://last9.io/blog/end-to-end-monitoring/
+      \endverb
+      \verb{url}
+      \verb https://last9.io/blog/end-to-end-monitoring/
+      \endverb
+    \endentry
+    \entry{Thalheim2017}{online}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=7896a3ef96148791076ed9b532b1f42b}{%
+           family={Thalheim},
+           familyi={T\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{026a5b2f5b82865c641c1b494c8948ed}
+      \strng{fullhash}{026a5b2f5b82865c641c1b494c8948ed}
+      \strng{fullhashraw}{026a5b2f5b82865c641c1b494c8948ed}
+      \strng{bibnamehash}{026a5b2f5b82865c641c1b494c8948ed}
+      \strng{authorbibnamehash}{026a5b2f5b82865c641c1b494c8948ed}
+      \strng{authornamehash}{026a5b2f5b82865c641c1b494c8948ed}
+      \strng{authorfullhash}{026a5b2f5b82865c641c1b494c8948ed}
+      \strng{authorfullhashraw}{026a5b2f5b82865c641c1b494c8948ed}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Tracing and Root Cause Detection in Distributed Systems}
+      \field{urlday}{7}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2017}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/1709.06686
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/1709.06686
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

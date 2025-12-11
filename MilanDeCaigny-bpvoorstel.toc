@@ -1,0 +1,18 @@
+\babel@toc {dutch}{}\relax 
+\contentsline {section}{\numberline {1}Inleiding}{1}{section.1}%
+\contentsline {section}{\numberline {2}Literatuurstudie}{2}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Monitoring in moderne havenbedrijven}{2}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Traditionele monitoringsmetho\discretionary {-}{}{}den en hun beperkingen}{2}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}End-to-end monitoring}{2}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}Operationele impact & KPI’s}{3}{subsection.2.4}%
+\contentsline {subsection}{\numberline {2.5}Conclusie}{3}{subsection.2.5}%
+\contentsline {section}{\numberline {3}Methodologie}{3}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Literatuurstudie}{3}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Analyse van het bestaande IT-land\discretionary {-}{}{}schap}{3}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Proof-of-concept}{3}{subsection.3.3}%
+\contentsline {subsection}{\numberline {3.4}Evaluatie}{3}{subsection.3.4}%
+\contentsline {subsection}{\numberline {3.5}Synthese en conclusies}{4}{subsection.3.5}%
+\contentsline {section}{\numberline {4}Verwachte resultaten}{4}{section.4}%
+\contentsline {section}{\numberline {5}Conclusie}{4}{section.5}%
+\contentsline {section}{Referenties}{4}{section.5}%
+\contentsfinish 
